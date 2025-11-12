@@ -1,0 +1,41 @@
+alphabet:
+  custom_chars: ''
+  use_vietnamese: true
+data_gen:
+  augmentation: true
+  blur_prob: 0.2
+  max_text_length: 25
+  noise_prob: 0.3
+  rotation_prob: 0.1
+model:
+  hidden_size: 256
+  input_channels: 1
+  max_width: 256
+  num_lstm_layers: 2
+  target_height: 32
+paths:
+  config_dir: config
+  data_dir: data
+  logs_dir: logs
+  models_dir: models
+  output_dir: output
+  processed_data: data/processed
+  raw_data: data/raw
+preprocessing:
+  gaussian_kernel: 3
+  target_height: 32
+  target_width: null
+  threshold_method: adaptive
+training:
+  batch_size: 16
+  early_stopping_patience: 20
+  gradient_clip: 5.0
+  learning_rate: 0.0001
+  num_epochs: 50
+  num_train_samples: 50000
+  num_val_samples: 5000
+  num_workers: 2
+  save_interval: 5
+  use_synthetic: true
+  train_manifest: data/processed/sroie/train_manifest.jsonl
+  val_manifest: data/processed/sroie/val_manifest.jsonl
